@@ -11,4 +11,8 @@ Part 3 Readme about functions/介绍各函数及对应参数
 
 Part 4 Ending/尾声
 
+简介：
+
+本库大部分为本人自己创作完成（部分代码借鉴），为多功能一体机的库版本
+
 
