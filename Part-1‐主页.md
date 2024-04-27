@@ -3,12 +3,12 @@ Welcome to the All-in-one-Including wiki!/欢迎来到多功能一体机库版�
 
 Search/目录
 
-Page 1 Home/主页+简介
+Part 1 Home/主页+简介
 
-Page 2 Readme/简单介绍
+Part 2 Readme/简单介绍
 
-Page 3-  Readme about functions/介绍各函数及对应参数
+Part 3 Readme about functions/介绍各函数及对应参数
 
-Page  Ending/尾声
+Part 4 Ending/尾声
 
 
